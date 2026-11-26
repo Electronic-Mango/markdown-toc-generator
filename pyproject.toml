@@ -42,6 +42,7 @@ select = ["ALL"]
 ignore = [
     "D",  # Remove if I even add docstrings to the project (probably won't).
     "COM812",  # Can cause conflicts with the formatter.
+    "CPY001",
     "ERA",
     "FBT",
     "T20",  # TODO: Look for a better way of displaying output.
